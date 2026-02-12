@@ -1,0 +1,22 @@
+{
+    "name": "EspLog",
+    "description": "A library for simple logging on the ESP32.",
+    "version": "1.0.0",
+    "keywords": [
+        "esp32",
+        "logging",
+        "log"
+    ],
+    "authors": [
+        {
+            "name": "y-decimal"
+        }
+    ],
+    "frameworks": [
+        "Arduino",
+        "ESP-IDF"
+    ],
+    "platforms": [
+        "espressif32"
+    ]
+}
